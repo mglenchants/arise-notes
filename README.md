@@ -21,7 +21,7 @@ A sleek, Solo Leveling–inspired **Liquid Glass** Quick Notes & Multiple Remind
 Download or open [`index.html`](index.html) directly in any modern desktop or mobile browser—everything is self-contained in a single file with `localStorage` and `IndexedDB` persistence.
 
 ### Android App (APK)
-Download the latest signed **`AriseNotes-v2.0.apk`** from the [Releases](https://github.com/mglenchants/arise-notes/releases) page and install it on Android 7.0+ (API 24–35).
+Download the signed **[AriseNotes-v2.0.apk](releases/AriseNotes-v2.0.apk)** directly from this repository (or the [v2.0 Release](https://github.com/mglenchants/arise-notes/releases/tag/v2.0)) and install it on Android 7.0+ (API 24–35).
 
 ### Build Android APK from Source
 Requires OpenJDK 11+ and Android SDK (`build-tools/35.0.0` & `platforms/android-35`):

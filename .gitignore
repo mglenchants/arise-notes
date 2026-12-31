@@ -1,6 +1,7 @@
 # Build outputs & local signing keys
 android/build/
 *.apk
+!releases/AriseNotes-v2.0.apk
 *.jks
 *.keystore
 .DS_Store
